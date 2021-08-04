@@ -1,4 +1,3 @@
-# **uhInfo**
 **uhInfo** is software tool written on C/C++,designed
 to help you to know more about you system and hardware
 which is in use.
