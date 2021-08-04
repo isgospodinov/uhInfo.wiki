@@ -10,15 +10,15 @@ Public License version 3 or any later version.
 ***
 ### Main view
 
-![Main view](http://www.uhinfo.free.bg/uhInfo_F30m.png)
+![Main view](http://www.uhinfo.free.bg/gallery/github/uhInfo_m.png)
 
 
 
 ### Cpu unit`s activity
 
-![Cpu unit`s activity](http://www.uhinfo.free.bg/uhInfo_F28c.png)
+![Cpu unit`s activity](http://www.uhinfo.free.bg/gallery/github/uhInfo_c.png)
 
 
 ### Temperature`s monitor
 
-![Temperature`s monitor](http://www.uhinfo.free.bg/uhInfo_F28t.png)
+![Temperature`s monitor](http://www.uhinfo.free.bg/gallery/github/uhInfo_t.png)
