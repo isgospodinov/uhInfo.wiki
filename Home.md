@@ -8,17 +8,17 @@ Public License version 3 or any later version.
 
 
 ***
-### uhInfo Main view
+### Main view
 
 ![Main view](http://www.uhinfo.free.bg/uhInfo_F30m.png)
 
 
 
-### uhInfo Cpu unit`s activity
+### Cpu unit`s activity
 
 ![Cpu unit`s activity](http://www.uhinfo.free.bg/uhInfo_F28c.png)
 
 
-### uhInfo Temperature`s monitor
+### Temperature`s monitor
 
 ![Temperature`s monitor](http://www.uhinfo.free.bg/uhInfo_F28t.png)
