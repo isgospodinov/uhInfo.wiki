@@ -29,3 +29,11 @@ Double-click the drawing area with the left mouse button
 for details.      
 You will see something like this :      
 ![Temperature`s monitor](http://www.uhinfo.free.bg/gallery/github/uhInfo_tdv.png)
+
+
+Each monitored sensor is associated with a specific color.       
+To change the association click on the cell with the color you want to change.        
+You will see something like this :            
+![](http://uhinfo.free.bg/gallery/github/uhInfo_cf.png)        
+Or something like that :           
+![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_cb.png)
