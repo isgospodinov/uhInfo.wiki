@@ -18,6 +18,13 @@ Public License version 3 or any later version.
 
 ![Cpu unit`s activity](http://www.uhinfo.free.bg/gallery/github/uhInfo_c.png)
 
+OR           
+![Cpu unit`s activity](http://www.uhinfo.free.bg/gallery/github/uhInfo_coc.png)
+
+OR           
+![Cpu unit`s activity](http://www.uhinfo.free.bg/gallery/github/uhInfo_co.png)
+
+
 
 ### Temperature`s monitor
 
