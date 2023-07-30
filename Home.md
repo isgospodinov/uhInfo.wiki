@@ -45,5 +45,5 @@ You will see something like this :
 ![](http://uhinfo.free.bg/gallery/github/uhInfo_cf.png)        
 Or something like that :          
 Now,click once with right mouse button on white dot to show dialog.    
-From the ComboBox select a sensor whose color association you want to change.    
+From select a sensor whose color association you want to change.    
 ![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_cb.png)
