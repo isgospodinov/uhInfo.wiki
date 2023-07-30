@@ -44,6 +44,5 @@ To change the association click on the cell with the color you want to change.
 You will see something like this :            
 ![](http://uhinfo.free.bg/gallery/github/uhInfo_cf.png)        
 Or something like that :          
-Now,click once with right mouse button on white dot to show dialog.    
-From select a sensor whose color association you want to change.    
+Now,click once with right mouse button on white dot to show dialog.      
 ![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_cb.png)
