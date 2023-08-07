@@ -45,4 +45,12 @@ You will see something like this :
 ![](http://uhinfo.free.bg/gallery/github/uhInfo_cf.png)        
 Or something like that :          
 Now,click once with right mouse button on white dot to show dialog.      
-![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_cb.png)
+![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_cb.png)     
+        
+       
+**Update** :     
+t° monitor:Selected temperatures :     
+ToolBar & button Utility removed.      
+The functionality is taken over by the white triangle at the top right corner.     
+To show CPU status dialog click once over it with right mouse button.    
+![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_stu.png)
