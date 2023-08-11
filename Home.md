@@ -60,4 +60,4 @@ initial support of a mechanism that stress system.
 To activate, press the large white circle once with the right mouse button.     
 ![Temperature`s monitor](http://uhinfo.free.bg/gallery/github/uhInfo_st1.png)   
 Тhe color of the circle changes to red.    
-To deactivate, right-click the red circle.
+To deactivate, right-click the red circle.    
